@@ -524,6 +524,19 @@
         }
 
         /* Projects */
+        .proj-subsection {
+            margin-bottom: 80px;
+        }
+
+        .proj-subsection-title {
+            font-family: 'Syne', sans-serif;
+            font-weight: 700;
+            font-size: 28px;
+            color: var(--accent);
+            margin-bottom: 40px;
+            letter-spacing: -1px;
+        }
+
         .proj-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -980,18 +993,20 @@
             font-size: 11px;
             letter-spacing: 1.5px;
             text-transform: uppercase;
-            color: var(--text3);
+            color: var(--accent);
             text-decoration: none;
-            border: 1px solid var(--border);
+            border: 1px solid rgba(0,212,255,0.4);
             padding: 7px 14px;
             transition: all 0.25s;
             position: relative;
             z-index: 2;
+            background: rgba(0,212,255,0.08);
         }
         .proj-link:hover {
             color: var(--accent);
-            border-color: rgba(0,212,255,0.4);
-            background: rgba(0,212,255,0.05);
+            border-color: rgba(0,212,255,0.6);
+            background: rgba(0,212,255,0.15);
+            box-shadow: 0 0 20px rgba(0,212,255,0.2);
         }
     </style>
 </head>
@@ -1014,7 +1029,6 @@
             <li><a href="#skills">Skills</a></li>
             <li><a href="#achievements">Achievements</a></li>
             <li><a href="#contact">Contact</a></li>
-            <li><a href="https://drive.google.com/file/d/18gtQlx8zCI-UqslYrrYb-l2mOPX_wODK/view?usp=sharing" target="_blank" style="color: var(--accent); border: 1px solid rgba(0,212,255,0.3); padding: 5px 12px;">Resume ↗</a></li>
         </ul>
     </nav>
 
@@ -1030,7 +1044,7 @@
                 <p class="hero-title">Data Analytics · Data Science · Machine Learning · Artificial Intelligence</p>
                 <p class="hero-desc">
                     IIT Hyderabad graduate with deep expertise in predictive analytics, machine learning, NLP, and
-                    end-to-end data pipelines. I build systems that turn raw data into business decisions.
+                    end-to-end data & AI pipelines. I build systems that turn raw data into business decisions.
                 </p>
                 <div class="hero-cta">
                     <a href="mailto:chaitanyakumar160@gmail.com" class="btn btn-primary">↗ Get in touch</a>
@@ -1112,22 +1126,6 @@
 
                 <div class="exp-item reveal">
                     <div>
-                        <div class="exp-company">ICICI Bank</div>
-                        <div class="exp-period">Jul 2025 – Nov 2025</div>
-                    </div>
-                    <div>
-                        <div class="exp-role">Management Trainee</div>
-                        <ul class="exp-bullets">
-                            <li>Managed a portfolio of <strong style="color:var(--accent2)">10+</strong> corporate healthcare clients, analyzing financial statements and operational data to assess business performance.</li>
-                            <li>Conducted market and client analysis to identify cross-selling opportunities, identifying cross-selling opportunities across multiple clients and supporting revenue growth strategies.</li>
-                            <li>Structured and analyzed client portfolio data to derive profitability insights, improving client prioritization and decision-making efficiency.</li>
-                        </ul>
-                    </div>
-                    <span class="exp-badge badge-blue">Full-time</span>
-                </div>
-
-                <div class="exp-item reveal">
-                    <div>
                         <div class="exp-company">GenScriptAI</div>
                         <div class="exp-period">Jan 2025 – Feb 2025</div>
                     </div>
@@ -1172,118 +1170,154 @@
                 <h2 class="section-title">Projects</h2>
                 <div class="section-line"></div>
             </div>
-            <div class="proj-grid">
-                <div class="proj-card reveal">
-                    <div class="proj-num">01</div>
-                    <div class="proj-accent"></div>
-                    <h3 class="proj-name">Drug Demand Forecasting & Inventory Optimization</h3>
-                    <p class="proj-desc">End-to-end system integrating time-series forecasting, predictive analytics,
-                        and NLP on unstructured data. Built a scalable ETL pipeline and MySQL database architecture for
-                        structured ingestion and model deployment. Optimized inventory levels with reorder points and
-                        safety stock to reduce stockouts while enabling real-time AI-driven decision support.</p>
-                    <div class="proj-tags">
-                        <span class="tag">Time Series</span>
-                        <span class="tag">NLP</span>
-                        <span class="tag">MySQL</span>
-                        <span class="tag">ETL Pipeline</span>
-                        <span class="tag">Forecasting</span>
-                        <span class="tag">Python</span>
+            <!-- AI/ML Section -->
+            <div class="proj-subsection">
+                <h3 class="proj-subsection-title">AI/ML</h3>
+                <div class="proj-grid">
+                    <div class="proj-card reveal">
+                        <div class="proj-num">01</div>
+                        <div class="proj-accent"></div>
+                        <h3 class="proj-name">AI Data Analyst Agent</h3>
+                        <p class="proj-desc">Flask application that transforms any CSV dataset into a comprehensive analysis report through an automated ML pipeline. Upload a dataset, select a target column, and receive automated EDA, feature engineering, Random Forest training, risk flags, and interactive visualizations — all without writing a single line of code. An AI chat agent with tool-calling capabilities answers questions grounded in your actual data, with PDF report export support. Deployed on Render.com.</p>
+                        <div class="proj-tags">
+                            <span class="tag">Flask</span>
+                            <span class="tag">Scikit-learn</span>
+                            <span class="tag">OpenAI Tool Calling</span>
+                            <span class="tag">Pandas</span>
+                            <span class="tag">Matplotlib / Seaborn</span>
+                            <span class="tag">ReportLab</span>
+                            <span class="tag">Render</span>
+                            <span class="tag">Python</span>
+                        </div>
+                        <a href="https://github.com/chaitanyakumarcodes/ai-data-analyst-app" target="_blank" class="proj-link">⌥ View on GitHub</a>
                     </div>
-                    <a href="https://github.com/chaitanyakumarcodes/Drug-Demand-Forecasting-Inventory-Optimization" target="_blank" class="proj-link">
-                        ⌥ View on GitHub
-                    </a>
+                    <div class="proj-card reveal">
+                        <div class="proj-num">02</div>
+                        <div class="proj-accent"></div>
+                        <h3 class="proj-name">Personal Finance Advisor using RAG</h3>
+                        <p class="proj-desc">Web app that reads your bank statement (CSV or PDF), auto-categorizes every transaction into 13 spending categories, detects anomalies via Z-score, budget threshold, and month-over-month velocity analysis, and lets you chat with an AI advisor grounded in your actual financial data. Backed by a curated RAG knowledge base of 13 Indian personal finance documents and deployed with Gunicorn on AWS Elastic Beanstalk.</p>
+                        <div class="proj-tags">
+                            <span class="tag">RAG</span>
+                            <span class="tag">OpenAI GPT-4o</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">TF-IDF / FAISS</span>
+                            <span class="tag">Anomaly Detection</span>
+                            <span class="tag">Pandas</span>
+                            <span class="tag">AWS</span>
+                            <span class="tag">Chart.js</span>
+                        </div>
+                        <a href="https://github.com/chaitanyakumarcodes/personal-finance-advisor-using-rag" target="_blank" class="proj-link">⌥ View on GitHub</a>
+                    </div>
+                    <div class="proj-card reveal">
+                        <div class="proj-num">03</div>
+                        <div class="proj-accent"></div>
+                        <h3 class="proj-name">AI Video Generation Pipeline</h3>
+                        <p class="proj-desc">Flask API that converts a book title and summary into a cinematic reel video. Auto-detects genre, generates scene images via Stable Diffusion (Realistic Vision V5.1), adds TTS narration with Pillow-rendered subtitles, and layers ambient background music — all assembled via FFmpeg into a final MP4.</p>
+                        <div class="proj-tags">
+                            <span class="tag">Stable Diffusion</span>
+                            <span class="tag">Text-to-Video</span>
+                            <span class="tag">TTS</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">FFmpeg</span>
+                            <span class="tag">HuggingFace</span>
+                            <span class="tag">Multimodal AI</span>
+                            <span class="tag">Python</span>
+                        </div>
+                        <a href="https://github.com/chaitanyakumarcodes/ai_video_generator" target="_blank" class="proj-link">⌥ View on GitHub</a>
+                    </div>
+                    <div class="proj-card reveal">
+                        <div class="proj-num">04</div>
+                        <div class="proj-accent"></div>
+                        <h3 class="proj-name">AI Song Generation Pipeline</h3>
+                        <p class="proj-desc">Flask-based pipeline that transforms a book summary into a complete song. Uses the Cohere API for genre detection and lyric generation, TTS for vocal synthesis, MusicGen for AI-composed background music, and Pydub for merging vocals and instrumentals into a final downloadable MP3.</p>
+                        <div class="proj-tags">
+                            <span class="tag">Cohere API</span>
+                            <span class="tag">MusicGen</span>
+                            <span class="tag">TTS</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">Pydub</span>
+                            <span class="tag">Generative AI</span>
+                            <span class="tag">LLM</span>
+                        </div>
+                        <a href="https://github.com/Shubham-kumar6398/Ai_song_generator" target="_blank" class="proj-link">⌥ View on GitHub</a>
+                    </div>
+                    <div class="proj-card reveal">
+                        <div class="proj-num">05</div>
+                        <div class="proj-accent"></div>
+                        <h3 class="proj-name">Multimodal Image Sentiment Analysis</h3>
+                        <p class="proj-desc">Multimodal sentiment analysis system integrating image-based CNN (ResNet) with OCR-extracted text for emotion classification. Fine-tuned ResNet on a custom web-scraped dataset, incorporating Tesseract OCR for text extraction and combining visual + textual sentiment for enhanced accuracy. Deployed via Flask for real-time analysis.</p>
+                        <div class="proj-tags">
+                            <span class="tag">ResNet / CNN</span>
+                            <span class="tag">OCR / Tesseract</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">Computer Vision</span>
+                            <span class="tag">PyTorch</span>
+                            <span class="tag">Sentiment NLP</span>
+                        </div>
+                        <a href="https://github.com/chaitanyakumarcodes/image-sentiment-classification" target="_blank" class="proj-link">⌥ View on GitHub</a>
+                    </div>
                 </div>
-                <div class="proj-card reveal">
-                    <div class="proj-num">02</div>
-                    <div class="proj-accent"></div>
-                    <h3 class="proj-name">Customer Shopping Behavior Analysis</h3>
-                    <p class="proj-desc">Analyzed 3,900+ customer transactions using Python to uncover trends in spending, demographics, and product preferences. Performed data preprocessing and feature engineering, and leveraged SQL to extract business insights including customer segmentation and revenue drivers. Built an interactive Power BI dashboard to visualize key metrics and support data-driven decision-making.</p>
-                    <div class="proj-tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">SQL</span>
-                        <span class="tag">Power BI</span>
-                        <span class="tag">EDA</span>
-                        <span class="tag">Feature Engineering</span>
-                        <span class="tag">Customer Segmentation</span>
-                        <span class="tag">Data Visualization</span>
+            </div>
+
+            <!-- Data Projects Section -->
+            <div class="proj-subsection">
+                <h3 class="proj-subsection-title">Data Projects</h3>
+                <div class="proj-grid">
+                    <div class="proj-card reveal">
+                        <div class="proj-num">01</div>
+                        <div class="proj-accent"></div>
+                        <h3 class="proj-name">Drug Demand Forecasting & Inventory Optimization</h3>
+                        <p class="proj-desc">End-to-end system integrating time-series forecasting, predictive analytics,
+                            and NLP on unstructured data. Built a scalable ETL pipeline and MySQL database architecture for
+                            structured ingestion and model deployment. Optimized inventory levels with reorder points and
+                            safety stock to reduce stockouts while enabling real-time AI-driven decision support.</p>
+                        <div class="proj-tags">
+                            <span class="tag">Time Series</span>
+                            <span class="tag">NLP</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">ETL Pipeline</span>
+                            <span class="tag">Forecasting</span>
+                            <span class="tag">Python</span>
+                        </div>
+                        <a href="https://github.com/chaitanyakumarcodes/Drug-Demand-Forecasting-Inventory-Optimization" target="_blank" class="proj-link">
+                            ⌥ View on GitHub
+                        </a>
                     </div>
-                    <a href="https://github.com/chaitanyakumarcodes/customer-analytics" target="_blank" class="proj-link">
-                        ⌥ View on GitHub
-                    </a>
-                </div>
-                <div class="proj-card reveal">
-                    <div class="proj-num">03</div>
-                    <div class="proj-accent"></div>
-                    <h3 class="proj-name">Multimodal Image Sentiment Analysis</h3>
-                    <p class="proj-desc">Multimodal sentiment analysis system integrating image-based CNN (ResNet) with
-                        OCR-extracted text for emotion classification. Fine-tuned ResNet on a custom web-scraped
-                        dataset, incorporating Tesseract OCR for text extraction and combining visual + textual
-                        sentiment for enhanced accuracy. Deployed via Flask for real-time analysis.</p>
-                    <div class="proj-tags">
-                        <span class="tag">ResNet / CNN</span>
-                        <span class="tag">OCR / Tesseract</span>
-                        <span class="tag">Flask</span>
-                        <span class="tag">Computer Vision</span>
-                        <span class="tag">PyTorch</span>
-                        <span class="tag">Sentiment NLP</span>
+                    <div class="proj-card reveal">
+                        <div class="proj-num">02</div>
+                        <div class="proj-accent"></div>
+                        <h3 class="proj-name">Credit Card Behavior Score — IIT Bombay × IDFC Bank</h3>
+                        <p class="proj-desc">Production-grade credit risk behavior scoring system built for the IIT Bombay & IDFC Bank hackathon. Engineered features across 30/60/90-day windows covering utilization, payment behavior, delinquency, and bureau attributes. Trained and compared Logistic Regression, XGBoost, LightGBM, and neural networks under a rigorous OOT validation framework with PSI, Gini, and KS metrics. LightGBM champion achieved OOT Gini of 0.56 and PSI of 0.07.</p>
+                        <div class="proj-tags">
+                            <span class="tag">Credit Risk</span>
+                            <span class="tag">LightGBM</span>
+                            <span class="tag">XGBoost</span>
+                            <span class="tag">SHAP</span>
+                            <span class="tag">Optuna</span>
+                            <span class="tag">WoE / IV</span>
+                            <span class="tag">OOT Validation</span>
+                            <span class="tag">PyTorch</span>
+                        </div>
+                        <a href="https://github.com/chaitanyakumarcodes/credit-card-behavior-score" target="_blank" class="proj-link">⌥ View on GitHub</a>
                     </div>
-                    <a href="https://github.com/chaitanyakumarcodes/image-sentiment-classification" target="_blank" class="proj-link">
-                        ⌥ View on GitHub
-                    </a>
-                </div>
-                <div class="proj-card reveal">
-                    <div class="proj-num">04</div>
-                    <div class="proj-accent"></div>
-                    <h3 class="proj-name">AI Song Generation Pipeline</h3>
-                    <p class="proj-desc">Flask-based pipeline that transforms a book summary into a complete song. Uses the Cohere API for genre detection and lyric generation, TTS for vocal synthesis, MusicGen for AI-composed background music, and Pydub for merging vocals and instrumentals into a final downloadable MP3.</p>
-                    <div class="proj-tags">
-                        <span class="tag">Cohere API</span>
-                        <span class="tag">MusicGen</span>
-                        <span class="tag">TTS</span>
-                        <span class="tag">Flask</span>
-                        <span class="tag">Pydub</span>
-                        <span class="tag">Generative AI</span>
-                        <span class="tag">LLM</span>
+                    <div class="proj-card reveal">
+                        <div class="proj-num">03</div>
+                        <div class="proj-accent"></div>
+                        <h3 class="proj-name">Customer Shopping Behavior Analysis</h3>
+                        <p class="proj-desc">Analyzed 3,900+ customer transactions using Python to uncover trends in spending, demographics, and product preferences. Performed data preprocessing and feature engineering, and leveraged SQL to extract business insights including customer segmentation and revenue drivers. Built an interactive Power BI dashboard to visualize key metrics and support data-driven decision-making.</p>
+                        <div class="proj-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Power BI</span>
+                            <span class="tag">EDA</span>
+                            <span class="tag">Feature Engineering</span>
+                            <span class="tag">Customer Segmentation</span>
+                            <span class="tag">Data Visualization</span>
+                        </div>
+                        <a href="https://github.com/chaitanyakumarcodes/customer-analytics" target="_blank" class="proj-link">
+                            ⌥ View on GitHub
+                        </a>
                     </div>
-                    <a href="https://github.com/Shubham-kumar6398/Ai_song_generator" target="_blank" class="proj-link">⌥ View on GitHub</a>
-                </div>
-                <div class="proj-card reveal">
-                    <div class="proj-num">05</div>
-                    <div class="proj-accent"></div>
-                    <h3 class="proj-name">AI Video Generation Pipeline</h3>
-                    <p class="proj-desc">Flask API that converts a book title and summary into a cinematic reel video. Auto-detects genre, generates scene images via Stable Diffusion (Realistic Vision V5.1), adds TTS narration with Pillow-rendered subtitles, and layers ambient background music — all assembled via FFmpeg into a final MP4.</p>
-                    <div class="proj-tags">
-                        <span class="tag">Stable Diffusion</span>
-                        <span class="tag">Text-to-Video</span>
-                        <span class="tag">TTS</span>
-                        <span class="tag">Flask</span>
-                        <span class="tag">FFmpeg</span>
-                        <span class="tag">HuggingFace</span>
-                        <span class="tag">Multimodal AI</span>
-                        <span class="tag">Python</span>
-                    </div>
-                    <a href="https://github.com/chaitanyakumarcodes/ai_video_generator" target="_blank" class="proj-link">⌥ View on GitHub</a>
-                </div>
-                <div class="proj-card reveal">
-                    <div class="proj-num">06</div>
-                    <div class="proj-accent"></div>
-                    <h3 class="proj-name">Coal Gasification Plant — Efficiency Prediction Tool</h3>
-                    <p class="proj-desc">Industrial-grade predictive model for Methane Output efficiency in a Coal
-                        Gasification Plant at Jindal Steel. Incorporated function modeling, regression analysis, and
-                        neural networks on real plant sensor data after thorough EDA and feature engineering. Achieved
-                        93% accuracy with time series validation on carbon and energy efficiency metrics.</p>
-                    <div class="proj-tags">
-                        <span class="tag">Neural Networks</span>
-                        <span class="tag">Regression</span>
-                        <span class="tag">Feature Engineering</span>
-                        <span class="tag">EDA</span>
-                        <span class="tag">Time Series</span>
-                        <span class="tag">Scikit-learn</span>
-                        <span class="tag">Industrial ML</span>
-                    </div>
-                    <a href="https://github.com/chaitanyakumarcodes/JSPL-Methane-Output" target="_blank" class="proj-link">
-                        ⌥ View on GitHub
-                    </a>
                 </div>
             </div>
         </div>
